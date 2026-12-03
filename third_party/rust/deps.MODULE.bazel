@@ -27,6 +27,12 @@ crate.spec(
     package = "hex",
     version = "=0.4.3",
 )
+
+crate.spec(
+    package = "encoding_rs", 
+    version = "=0.8.35",
+)
+
 crate.spec(
     package = "thiserror",
     version = "=2.0.20",
