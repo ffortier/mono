@@ -16,6 +16,10 @@ crate.spec(
     version = "=0.12.28",
 )
 crate.spec(
+    package = "icu_locale_core",
+    version = "=2.2.0",
+)
+crate.spec(
     package = "anyhow",
     version = "=1.0.104",
 )
