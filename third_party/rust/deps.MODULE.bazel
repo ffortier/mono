@@ -56,7 +56,7 @@ crate.spec(
 )
 crate.spec(
     package = "byteorder",
-    version = "=1.5.0",
+    version = "=1.5.1",
 )
 crate.spec(
     package = "flate2",
