@@ -51,9 +51,9 @@ http_archive(
     build_file = "//third_party/cpp:slog.BUILD.bazel",
     patch_args = ["-p1"],
     patches = ["//third_party/cpp:slog_wasm32.patch"],
-    sha256 = "22d06d8f67a7668b1344f6e8486cc58806d1e5f38b40c715cc80cb023e752f10",
-    strip_prefix = "slog-1.8.48",
-    urls = ["https://github.com/kala13x/slog/archive/refs/tags/v1.8.48.tar.gz"],
+    sha256 = "d1e39d9cba423356e40fee5c0c22a2b65167c3688c8ac4bec4257636478d599b",
+    strip_prefix = "slog-3001f57f0f6795b4fce1ccca34fffa6f6b0285f2",
+    urls = ["https://github.com/PaoloMazzon/slog/archive/3001f57f0f6795b4fce1ccca34fffa6f6b0285f2.zip"],
 )
 
 http_archive(
