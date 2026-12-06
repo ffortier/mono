@@ -1,1 +1,1 @@
-bazel_dep(name = "nasm", version = "2.16.03.bcr.4")
+bazel_dep(name = "nasm", version = "3.02")
