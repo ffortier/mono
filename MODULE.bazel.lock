@@ -349,7 +349,7 @@
     },
     "//third_party/deno:extension.bzl%deno": {
       "general": {
-        "bzlTransitiveDigest": "kZH3wDXxfSSsVCqWAhmkopfhxU7HuBiPTLsTJR9JREU=",
+        "bzlTransitiveDigest": "rqqLfq5ujr2Ov87GCTFhG2YmPg81JgJj69hUEm7fHr8=",
         "usagesDigest": "OfnyPIJMtLFYiJgR7UJaUSV8a+nCFUro1DkLJZgFIfc=",
         "recordedInputs": [],
         "generatedRepoSpecs": {
